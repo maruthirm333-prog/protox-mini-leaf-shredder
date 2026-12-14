@@ -137,7 +137,7 @@ Solar energy is the primary heat source for the drying section.
 | **Drying method** | Solar-assisted forced-air drying |
 | **Cutting mechanism** | Rotary blade system |
 | **Development approach** | Build from scratch |
-
+| **charge is 2k **| 
 ## Repository contents
 
 ```
